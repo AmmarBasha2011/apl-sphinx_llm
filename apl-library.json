@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_llm",
+  "package": "sphinx-llm",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_llm للغة APL",
+  "description": "مكتبة sphinx_llm للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_llm.",
+  "entry": "sphinx_llm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-llm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_llm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_llm"
+}
