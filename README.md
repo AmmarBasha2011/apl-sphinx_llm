@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة sphinx_llm للغة APL
 
 مكتبة sphinx_llm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinx_llm`.
